@@ -157,12 +157,12 @@ h2 .shine{background:linear-gradient(100deg,var(--teal) 20%,#19c3a5 40%,var(--go
 <div class="grid" id="cards"></div></div></section>
 
 <section class="dark" id="resultados"><div class="wrap">
-<div class="kicker reveal">Resultado real no detalhe</div>
-<h2 class="reveal">Arraste e veja <em>o capricho</em></h2>
-<p class="lead reveal">Do detalhe das bocas brilhando ao fogão inteiro entregue: é esse padrão de capricho que seus clientes vão ver antes mesmo de chamar.</p>
-<div class="ba reveal" id="ba"><img src="__IMG_detalhe-limpo__" alt="Detalhe do fogão limpo, com as bocas e a mesa brilhando">
+<div class="kicker reveal">Antes e depois real</div>
+<h2 class="reveal">Arraste e veja <em>a diferença</em></h2>
+<p class="lead reveal">O mesmo fogão, do jeito que chegou e do jeito que a Vanete entregou. É esse padrão de detalhe que seus clientes vão ver antes mesmo de chamar.</p>
+<div class="ba reveal" id="ba"><img src="__IMG_antes__" alt="Fogão antes da limpeza, com gordura e sujeira nas bocas">
 <img class="after" src="__IMG_fogao__" alt="Fogão depois da limpeza, brilhando">
-<span class="lab" style="left:16px">DETALHE</span><span class="lab" style="right:16px">RESULTADO</span>
+<span class="lab" style="left:16px">ANTES</span><span class="lab" style="right:16px">DEPOIS</span>
 <div class="line"></div><div class="knob">&lt;&gt;</div></div>
 <div class="gal reveal" id="gal"></div>
 </div></section>
