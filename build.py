@@ -157,12 +157,12 @@ h2 .shine{background:linear-gradient(100deg,var(--teal) 20%,#19c3a5 40%,var(--go
 <div class="grid" id="cards"></div></div></section>
 
 <section class="dark" id="resultados"><div class="wrap">
-<div class="kicker reveal">Antes e depois real</div>
-<h2 class="reveal">Arraste e veja <em>a diferença</em></h2>
-<p class="lead reveal">O mesmo fogão, do jeito que chegou e do jeito que a Vanete entregou. É esse padrão de detalhe que seus clientes vão ver antes mesmo de chamar.</p>
-<div class="ba reveal" id="ba"><img src="__IMG_antes__" alt="Fogão antes da limpeza, com gordura acumulada">
+<div class="kicker reveal">Resultado real no detalhe</div>
+<h2 class="reveal">Arraste e veja <em>o capricho</em></h2>
+<p class="lead reveal">Do detalhe das bocas brilhando ao fogão inteiro entregue: é esse padrão de capricho que seus clientes vão ver antes mesmo de chamar.</p>
+<div class="ba reveal" id="ba"><img src="__IMG_detalhe-limpo__" alt="Detalhe do fogão limpo, com as bocas e a mesa brilhando">
 <img class="after" src="__IMG_fogao__" alt="Fogão depois da limpeza, brilhando">
-<span class="lab" style="left:16px">ANTES</span><span class="lab" style="right:16px">DEPOIS</span>
+<span class="lab" style="left:16px">DETALHE</span><span class="lab" style="right:16px">RESULTADO</span>
 <div class="line"></div><div class="knob">&lt;&gt;</div></div>
 <div class="gal reveal" id="gal"></div>
 </div></section>
@@ -174,8 +174,8 @@ h2 .shine{background:linear-gradient(100deg,var(--teal) 20%,#19c3a5 40%,var(--go
 <div class="wrap" style="position:relative;z-index:2">
 <div class="kicker reveal">Vídeos reais do trabalho</div>
 <h2 class="reveal">Veja a Vanete <span class="shine">trabalhando</span></h2>
-<p class="lead reveal">Os 9 vídeos que ela mesma enviou, inteiros e sem corte, rodando sozinhos conforme você desce a página. É esse capricho que a cliente nova vê antes de chamar no WhatsApp.</p>
-<div><span class="vhint reveal">Toque num vídeo ou no botão pra pausar e retomar</span></div>
+<p class="lead reveal">Os 9 vídeos que ela mesma enviou, inteiros e sem corte. Eles ficam pausados: toque no play do vídeo que quiser ver. É esse capricho que a cliente nova vê antes de chamar no WhatsApp.</p>
+<div><span class="vhint reveal">Vídeos pausados: toque no play pra assistir e toque de novo pra pausar</span></div>
 <div class="stats reveal">
 <div class="stat"><b data-count="9">0</b><span>vídeos reais</span></div>
 <div class="stat"><b data-count="6">0</b><span>serviços na página</span></div>
@@ -183,15 +183,15 @@ h2 .shine{background:linear-gradient(100deg,var(--teal) 20%,#19c3a5 40%,var(--go
 <div class="stat"><b data-count="0" data-prefix="US$ ">0</b><span>de mensalidade</span></div>
 </div>
 <div class="vgrid" id="vgrid">
-<figure class="vcard spot tilt reveal" style="transition-delay:0ms"><video muted loop playsinline preload="none" poster="__IMG_poster-mao-na-massa__" data-src="videos/mao-na-massa.mp4" aria-label="Vídeo real: A Vanete com a mão na massa"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: A Vanete com a mão na massa">❚❚</button><figcaption class="vlab">A Vanete com a mão na massa<small>Banheira esfregada no detalhe</small></figcaption><div class="ring"></div></figure>
-<figure class="vcard spot tilt reveal" style="transition-delay:110ms"><video muted loop playsinline preload="none" poster="__IMG_poster-fogao-brilhando__" data-src="videos/fogao-brilhando.mp4" aria-label="Vídeo real: Fogão brilhando"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Fogão brilhando">❚❚</button><figcaption class="vlab">Fogão brilhando<small>Depois da limpeza completa</small></figcaption><div class="ring"></div></figure>
-<figure class="vcard spot tilt reveal" style="transition-delay:220ms"><video muted loop playsinline preload="none" poster="__IMG_poster-cozinha-em-acao__" data-src="videos/cozinha-em-acao.mp4" aria-label="Vídeo real: Cozinha em ação"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Cozinha em ação">❚❚</button><figcaption class="vlab">Cozinha em ação<small>Bancada, fogão e micro-ondas</small></figcaption><div class="ring"></div></figure>
-<figure class="vcard spot tilt reveal" style="transition-delay:0ms"><video muted loop playsinline preload="none" poster="__IMG_poster-banheira-branca__" data-src="videos/banheira-branca.mp4" aria-label="Vídeo real: Banheira branca de novo"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Banheira branca de novo">❚❚</button><figcaption class="vlab">Banheira branca de novo<small>Banheiro entregue no capricho</small></figcaption><div class="ring"></div></figure>
-<figure class="vcard spot tilt reveal" style="transition-delay:110ms"><video muted loop playsinline preload="none" poster="__IMG_poster-banheira-no-detalhe__" data-src="videos/banheira-no-detalhe.mp4" aria-label="Vídeo real: Detalhe que faz diferença"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Detalhe que faz diferença">❚❚</button><figcaption class="vlab">Detalhe que faz diferença<small>Metais e cantos sem sujeira</small></figcaption><div class="ring"></div></figure>
-<figure class="vcard spot tilt reveal" style="transition-delay:220ms"><video muted loop playsinline preload="none" poster="__IMG_poster-forno-no-capricho__" data-src="videos/forno-no-capricho.mp4" aria-label="Vídeo real: Forno no capricho"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Forno no capricho">❚❚</button><figcaption class="vlab">Forno no capricho<small>Gordura removida por dentro e por fora</small></figcaption><div class="ring"></div></figure>
-<figure class="vcard spot tilt reveal" style="transition-delay:0ms"><video muted loop playsinline preload="none" poster="__IMG_poster-piso-e-rodapes__" data-src="videos/piso-e-rodapes.mp4" aria-label="Vídeo real: Piso e rodapés"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Piso e rodapés">❚❚</button><figcaption class="vlab">Piso e rodapés<small>Reflexo de casa bem cuidada</small></figcaption><div class="ring"></div></figure>
-<figure class="vcard spot tilt reveal" style="transition-delay:110ms"><video muted loop playsinline preload="none" poster="__IMG_poster-quarto-organizado__" data-src="videos/quarto-organizado.mp4" aria-label="Vídeo real: Quarto organizado"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Quarto organizado">❚❚</button><figcaption class="vlab">Quarto organizado<small>Ambiente leve pra descansar</small></figcaption><div class="ring"></div></figure>
-<figure class="vcard spot tilt reveal" style="transition-delay:220ms"><video muted loop playsinline preload="none" poster="__IMG_poster-sala-e-mudanca__" data-src="videos/sala-e-mudanca.mp4" aria-label="Vídeo real: Sala pronta pra mudança"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Sala pronta pra mudança">❚❚</button><figcaption class="vlab">Sala pronta pra mudança<small>Move in e move out sem stress</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:0ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-mao-na-massa__" data-src="videos/mao-na-massa.mp4" aria-label="Vídeo real: A Vanete com a mão na massa"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: A Vanete com a mão na massa">▶</button><figcaption class="vlab">A Vanete com a mão na massa<small>Banheira esfregada no detalhe</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:110ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-fogao-brilhando__" data-src="videos/fogao-brilhando.mp4" aria-label="Vídeo real: Fogão brilhando"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: Fogão brilhando">▶</button><figcaption class="vlab">Fogão brilhando<small>Depois da limpeza completa</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:220ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-cozinha-em-acao__" data-src="videos/cozinha-em-acao.mp4" aria-label="Vídeo real: Cozinha em ação"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: Cozinha em ação">▶</button><figcaption class="vlab">Cozinha em ação<small>Bancada, fogão e micro-ondas</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:0ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-banheira-branca__" data-src="videos/banheira-branca.mp4" aria-label="Vídeo real: Banheira branca de novo"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: Banheira branca de novo">▶</button><figcaption class="vlab">Banheira branca de novo<small>Banheiro entregue no capricho</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:110ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-banheira-no-detalhe__" data-src="videos/banheira-no-detalhe.mp4" aria-label="Vídeo real: Detalhe que faz diferença"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: Detalhe que faz diferença">▶</button><figcaption class="vlab">Detalhe que faz diferença<small>Metais e cantos sem sujeira</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:220ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-forno-no-capricho__" data-src="videos/forno-no-capricho.mp4" aria-label="Vídeo real: Forno no capricho"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: Forno no capricho">▶</button><figcaption class="vlab">Forno no capricho<small>Gordura removida por dentro e por fora</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:0ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-piso-e-rodapes__" data-src="videos/piso-e-rodapes.mp4" aria-label="Vídeo real: Piso e rodapés"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: Piso e rodapés">▶</button><figcaption class="vlab">Piso e rodapés<small>Reflexo de casa bem cuidada</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:110ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-quarto-organizado__" data-src="videos/quarto-organizado.mp4" aria-label="Vídeo real: Quarto organizado"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: Quarto organizado">▶</button><figcaption class="vlab">Quarto organizado<small>Ambiente leve pra descansar</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal paused" style="transition-delay:220ms"><video muted loop playsinline preload="metadata" poster="__IMG_poster-sala-e-mudanca__" data-src="videos/sala-e-mudanca.mp4" aria-label="Vídeo real: Sala pronta pra mudança"></video><button class="vbtn" aria-label="Reproduzir ou pausar vídeo: Sala pronta pra mudança">▶</button><figcaption class="vlab">Sala pronta pra mudança<small>Move in e move out sem stress</small></figcaption><div class="ring"></div></figure>
 </div>
 <p class="lead reveal" style="margin-top:30px;text-align:center">Gostou do que viu? <a href="https://wa.me/18562200921?text=Oi%2C%20Vanete!%20Vi%20seus%20v%C3%ADdeos%20e%20quero%20um%20or%C3%A7amento%20de%20limpeza." target="_blank" rel="noopener" style="color:var(--gold);font-weight:700">Chama a Vanete no WhatsApp</a> e pede seu orçamento.</p>
 </div></section>
@@ -234,7 +234,7 @@ $('#mq').innerHTML=[...words,...words].map(w=>`<span>${w} ✦</span>`).join('');
 const services=[
 ['Regular Cleaning','Limpeza de manutenção pra casa sempre em ordem, semana após semana, sem você perder seu dia de folga.','__IMG_sala__','Toda semana'],
 ['Deep Cleaning','Limpeza profunda nos detalhes que acumulam: fogão, bancadas, rodapés e aqueles cantos esquecidos.','__IMG_fogao__','No detalhe'],
-['Move In / Move Out','Casa pronta pra entrar ou pra entregar, limpa de ponta a ponta na mudança.','__IMG_cozinha2__','Mudança'],
+['Move In / Move Out','Casa pronta pra entrar ou pra entregar, limpa de ponta a ponta na mudança.','__IMG_move__','Mudança'],
 ['Cozinha completa','Bancada, pia, fogão e eletros brilhando, do jeito que aparece nas fotos reais aqui da página.','__IMG_bancada__','Brilho real'],
 ['Banheiros','Banheira, vaso, espelho e piso no capricho, com aquele cheiro de casa cuidada.','__IMG_banheiro__','Capricho'],
 ['Quartos e sala','Piso limpo, cama arrumada e ambiente leve pra descansar de verdade.','__IMG_quarto__','Conforto']];
@@ -274,7 +274,7 @@ if(on){audio=audio||new(window.AudioContext||window.webkitAudioContext)();const 
 o.frequency.value=880;g.gain.setValueAtTime(.06,audio.currentTime);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.7);
 o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.7)}};
 
-/* vídeos: autoplay silencioso na tela, pausa fora dela e no toque */
+/* vídeos: pausados por padrão; só tocam no play da pessoa e pausam fora da tela */
 const vcards=$$('.vcard');
 vcards.forEach(card=>{const v=card.querySelector('video'),b=card.querySelector('.vbtn');
 card.dataset.user='0';
@@ -284,8 +284,8 @@ function toggle(){if(v.paused){card.dataset.user='0';if(!v.src)v.src=v.dataset.s
 b.addEventListener('click',e=>{e.stopPropagation();toggle()});
 v.addEventListener('click',toggle);setBtn()});
 const vio=new IntersectionObserver(es=>es.forEach(e=>{const card=e.target,v=card.querySelector('video');
-if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;if(card.dataset.user!=='1')v.play().catch(()=>{})}
-else if(!v.paused)v.pause()}),{threshold:.35});
+if(e.isIntersecting){if(!v.src){v.src=v.dataset.src;v.load()}}
+else if(!v.paused)v.pause()}),{threshold:.05,rootMargin:'320px 0px'});
 vcards.forEach(c=>vio.observe(c));
 /* contadores */
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
