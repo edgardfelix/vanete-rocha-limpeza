@@ -4,3 +4,4 @@
 - Nome e logo propostos: Vanete Rocha Shine & Care Cleaning, casinha com brilho dourado em SVG. Ela pode trocar.
 - Material real dela: 3 fotos (cozinha, fogão, bancada) e 9 vídeos; frames limpos extraídos (banheiro, banheira, piso, quarto, sala, micro-ondas, ela trabalhando, fogão antes). Antes/depois do fogão com frames reais.
 - Pendências: dias de funcionamento, área exata atendida, serviços exatos que oferece, preços dela, nome/logo aprovados.
+- Revisão 28/12: os 9 vídeos reais dela incorporados tocando na página (H.264 480x854 mudo, autoplay na tela, pausa no toque/botão, sem corte). No repo ficam como videos/*.mp4.b64 (snapshot só UTF-8); o build da Vercel decodifica para videos/*.mp4.

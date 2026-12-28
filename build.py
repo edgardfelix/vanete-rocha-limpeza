@@ -102,12 +102,40 @@ footer{background:var(--deep);color:#cdeee4;padding:54px 20px;text-align:center}
 #sound{background:none;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:10px;padding:8px 11px;font-family:Verdana,sans-serif;font-size:11px;cursor:pointer}
 @media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.floatcards{display:none}header nav{display:none}.brand{grid-template-columns:1fr}}
 @media(max-width:560px){.grid,.flow{grid-template-columns:1fr}section{padding:64px 16px}.hero-in{padding:110px 16px 44px}.ba{aspect-ratio:4/5}.logo span{font-size:14px}}
+
+/* ===== vídeos reais + efeitos extras ===== */
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(45,212,191,.16),rgba(242,193,78,.08) 45%,transparent 68%);transform:translate(-50%,-50%);opacity:0;transition:opacity .5s;mix-blend-mode:screen}
+@media(pointer:fine){#glow.on{opacity:1}}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none;opacity:.55;animation:drift 13s ease-in-out infinite alternate}
+.wave{display:block;width:100%;height:64px;margin-bottom:-1px}
+h2 .shine{background:linear-gradient(100deg,var(--teal) 20%,#19c3a5 40%,var(--gold) 55%,var(--teal) 75%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shineMove 5s linear infinite}
+.dark h2 .shine{background-image:linear-gradient(100deg,var(--gold) 20%,#ffe9a8 45%,var(--aqua) 60%,var(--gold) 80%)}
+@keyframes shineMove{to{background-position:-220% 0}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(45,212,191,.4);border-radius:20px;padding:22px 14px;text-align:center;position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-130%);animation:sweep 4.6s infinite}
+.stat b{font-size:clamp(30px,5vw,46px);color:var(--gold);display:block;line-height:1}
+.stat span{font-family:Verdana,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#bfe6da}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+.vcard{position:relative;border-radius:24px;overflow:hidden;background:#041613;box-shadow:0 26px 60px rgba(0,0,0,.5);border:1px solid rgba(45,212,191,.35);transform-style:preserve-3d;transition:box-shadow .35s}
+.vcard:hover{box-shadow:0 36px 80px rgba(45,212,191,.35)}
+.vcard video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#041613;cursor:pointer}
+.vcard .vlab{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 14px;color:#fff;background:linear-gradient(transparent,rgba(4,22,19,.92));font-family:Verdana,sans-serif;font-size:13px;font-weight:700;pointer-events:none}
+.vcard .vlab small{display:block;font-weight:400;font-size:11px;color:#bfe6da;margin-top:3px}
+.vbtn{position:absolute;top:12px;right:12px;z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.65);background:rgba(6,35,31,.72);backdrop-filter:blur(8px);color:#fff;font-size:15px;cursor:pointer;display:grid;place-items:center;transition:transform .25s,background .25s}
+.vbtn:hover{transform:scale(1.12);background:rgba(14,124,107,.9)}
+.vcard.paused .vbtn{background:rgba(242,193,78,.92);color:#06231f;animation:pulse 1.4s ease-in-out infinite alternate}
+.vcard .ring{position:absolute;inset:0;border-radius:24px;pointer-events:none;box-shadow:inset 0 0 0 2px rgba(242,193,78,0);transition:box-shadow .4s}
+.vcard.playing .ring{box-shadow:inset 0 0 0 2px rgba(45,212,191,.75),inset 0 0 42px rgba(45,212,191,.22)}
+.vhint{display:inline-flex;gap:8px;align-items:center;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.45);color:#d9f7ee;font-family:Verdana,sans-serif;font-size:12px;padding:10px 16px;border-radius:12px;margin-top:20px}
+@media(max-width:900px){.vgrid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.vgrid{gap:12px}.vcard .vlab{font-size:11px;padding:34px 10px 10px}.vbtn{width:40px;height:40px;top:8px;right:8px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}h1 .w span{transform:none}}
 </style></head><body>
 <div id="loader"><div class="loadlogo">__LOGO__<div class="sans" style="letter-spacing:.3em;font-size:11px;margin-top:12px">SHINE &amp; CARE</div></div></div>
-<div id="progress"></div>
+<div id="progress"></div><div id="glow"></div>
 <header><div class="logo">__LOGO__<span>Vanete Rocha<small>Shine &amp; Care Cleaning</small></span></div>
-<nav><a href="#servicos">Serviços</a><a href="#resultados">Resultados</a><a href="#como">Como funciona</a><a href="#marca">A marca</a></nav>
+<nav><a href="#servicos">Serviços</a><a href="#resultados">Resultados</a><a href="#videos">Vídeos</a><a href="#como">Como funciona</a><a href="#marca">A marca</a></nav>
 <button id="sound" aria-label="Som opcional">Som: desligado</button>
 <a class="btn small" href="https://wa.me/18562200921?text=Oi%2C%20Vanete!%20Quero%20um%20or%C3%A7amento%20de%20limpeza%20residencial." target="_blank" rel="noopener">Pedir orçamento</a></header>
 
@@ -137,6 +165,35 @@ footer{background:var(--deep);color:#cdeee4;padding:54px 20px;text-align:center}
 <span class="lab" style="left:16px">ANTES</span><span class="lab" style="right:16px">DEPOIS</span>
 <div class="line"></div><div class="knob">&lt;&gt;</div></div>
 <div class="gal reveal" id="gal"></div>
+</div></section>
+
+
+<section class="dark" id="videos" style="position:relative;overflow:hidden">
+<div class="orb" style="width:480px;height:480px;background:radial-gradient(circle,#2dd4bf,transparent 65%);top:-180px;left:-160px"></div>
+<div class="orb" style="width:520px;height:520px;background:radial-gradient(circle,#f2c14e,transparent 65%);bottom:-220px;right:-180px;opacity:.3;animation-delay:-6s"></div>
+<div class="wrap" style="position:relative;z-index:2">
+<div class="kicker reveal">Vídeos reais do trabalho</div>
+<h2 class="reveal">Veja a Vanete <span class="shine">trabalhando</span></h2>
+<p class="lead reveal">Os 9 vídeos que ela mesma enviou, inteiros e sem corte, rodando sozinhos conforme você desce a página. É esse capricho que a cliente nova vê antes de chamar no WhatsApp.</p>
+<div><span class="vhint reveal">Toque num vídeo ou no botão pra pausar e retomar</span></div>
+<div class="stats reveal">
+<div class="stat"><b data-count="9">0</b><span>vídeos reais</span></div>
+<div class="stat"><b data-count="6">0</b><span>serviços na página</span></div>
+<div class="stat"><b data-count="50" data-prefix="US$ ">0</b><span>estrutura completa</span></div>
+<div class="stat"><b data-count="0" data-prefix="US$ ">0</b><span>de mensalidade</span></div>
+</div>
+<div class="vgrid" id="vgrid">
+<figure class="vcard spot tilt reveal" style="transition-delay:0ms"><video muted loop playsinline preload="none" poster="__IMG_poster-mao-na-massa__" data-src="videos/mao-na-massa.mp4" aria-label="Vídeo real: A Vanete com a mão na massa"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: A Vanete com a mão na massa">❚❚</button><figcaption class="vlab">A Vanete com a mão na massa<small>Banheira esfregada no detalhe</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal" style="transition-delay:110ms"><video muted loop playsinline preload="none" poster="__IMG_poster-fogao-brilhando__" data-src="videos/fogao-brilhando.mp4" aria-label="Vídeo real: Fogão brilhando"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Fogão brilhando">❚❚</button><figcaption class="vlab">Fogão brilhando<small>Depois da limpeza completa</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal" style="transition-delay:220ms"><video muted loop playsinline preload="none" poster="__IMG_poster-cozinha-em-acao__" data-src="videos/cozinha-em-acao.mp4" aria-label="Vídeo real: Cozinha em ação"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Cozinha em ação">❚❚</button><figcaption class="vlab">Cozinha em ação<small>Bancada, fogão e micro-ondas</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal" style="transition-delay:0ms"><video muted loop playsinline preload="none" poster="__IMG_poster-banheira-branca__" data-src="videos/banheira-branca.mp4" aria-label="Vídeo real: Banheira branca de novo"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Banheira branca de novo">❚❚</button><figcaption class="vlab">Banheira branca de novo<small>Banheiro entregue no capricho</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal" style="transition-delay:110ms"><video muted loop playsinline preload="none" poster="__IMG_poster-banheira-no-detalhe__" data-src="videos/banheira-no-detalhe.mp4" aria-label="Vídeo real: Detalhe que faz diferença"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Detalhe que faz diferença">❚❚</button><figcaption class="vlab">Detalhe que faz diferença<small>Metais e cantos sem sujeira</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal" style="transition-delay:220ms"><video muted loop playsinline preload="none" poster="__IMG_poster-forno-no-capricho__" data-src="videos/forno-no-capricho.mp4" aria-label="Vídeo real: Forno no capricho"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Forno no capricho">❚❚</button><figcaption class="vlab">Forno no capricho<small>Gordura removida por dentro e por fora</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal" style="transition-delay:0ms"><video muted loop playsinline preload="none" poster="__IMG_poster-piso-e-rodapes__" data-src="videos/piso-e-rodapes.mp4" aria-label="Vídeo real: Piso e rodapés"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Piso e rodapés">❚❚</button><figcaption class="vlab">Piso e rodapés<small>Reflexo de casa bem cuidada</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal" style="transition-delay:110ms"><video muted loop playsinline preload="none" poster="__IMG_poster-quarto-organizado__" data-src="videos/quarto-organizado.mp4" aria-label="Vídeo real: Quarto organizado"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Quarto organizado">❚❚</button><figcaption class="vlab">Quarto organizado<small>Ambiente leve pra descansar</small></figcaption><div class="ring"></div></figure>
+<figure class="vcard spot tilt reveal" style="transition-delay:220ms"><video muted loop playsinline preload="none" poster="__IMG_poster-sala-e-mudanca__" data-src="videos/sala-e-mudanca.mp4" aria-label="Vídeo real: Sala pronta pra mudança"></video><button class="vbtn" aria-label="Pausar ou retomar vídeo: Sala pronta pra mudança">❚❚</button><figcaption class="vlab">Sala pronta pra mudança<small>Move in e move out sem stress</small></figcaption><div class="ring"></div></figure>
+</div>
+<p class="lead reveal" style="margin-top:30px;text-align:center">Gostou do que viu? <a href="https://wa.me/18562200921?text=Oi%2C%20Vanete!%20Vi%20seus%20v%C3%ADdeos%20e%20quero%20um%20or%C3%A7amento%20de%20limpeza." target="_blank" rel="noopener" style="color:var(--gold);font-weight:700">Chama a Vanete no WhatsApp</a> e pede seu orçamento.</p>
 </div></section>
 
 <section id="como"><div class="wrap">
@@ -216,6 +273,31 @@ let audio=null,on=false;$('#sound').onclick=()=>{on=!on;$('#sound').textContent=
 if(on){audio=audio||new(window.AudioContext||window.webkitAudioContext)();const o=audio.createOscillator(),g=audio.createGain();
 o.frequency.value=880;g.gain.setValueAtTime(.06,audio.currentTime);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.7);
 o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.7)}};
+
+/* vídeos: autoplay silencioso na tela, pausa fora dela e no toque */
+const vcards=$$('.vcard');
+vcards.forEach(card=>{const v=card.querySelector('video'),b=card.querySelector('.vbtn');
+card.dataset.user='0';
+function setBtn(){const p=v.paused;b.textContent=p?'▶':'❚❚';card.classList.toggle('paused',p);card.classList.toggle('playing',!p)}
+v.addEventListener('play',setBtn);v.addEventListener('pause',setBtn);
+function toggle(){if(v.paused){card.dataset.user='0';if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else{card.dataset.user='1';v.pause()}}
+b.addEventListener('click',e=>{e.stopPropagation();toggle()});
+v.addEventListener('click',toggle);setBtn()});
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const card=e.target,v=card.querySelector('video');
+if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;if(card.dataset.user!=='1')v.play().catch(()=>{})}
+else if(!v.paused)v.pause()}),{threshold:.35});
+vcards.forEach(c=>vio.observe(c));
+/* contadores */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+const el=e.target,end=+el.dataset.count,pre=el.dataset.prefix||'';let t0=null;
+function tick(ts){t0=t0||ts;const k=Math.min(1,(ts-t0)/1400);el.textContent=pre+Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick)}
+requestAnimationFrame(tick)}),{threshold:.5});
+$$('[data-count]').forEach(el=>cio.observe(el));
+/* brilho que segue o cursor no desktop */
+const glow=$('#glow');
+addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px';glow.classList.add('on')},{passive:true});
+/* parallax suave das orbes */
+addEventListener('scroll',()=>{const y=scrollY;$$('.orb').forEach((o,i)=>o.style.translate=`0 ${(y*.06*(i+1))%90}px`)},{passive:true});
 </script></body></html>'''
 logo='''<svg viewBox="0 0 64 64" role="img" aria-label="Logo Vanete Rocha Shine and Care Cleaning"><path d="M8 34 32 12l24 22v20a4 4 0 0 1-4 4H38V40H26v18H12a4 4 0 0 1-4-4z" fill="#2dd4bf"/><path d="M47 6l2.2 6.8L56 15l-6.8 2.2L47 24l-2.2-6.8L38 15l6.8-2.2z" fill="#f2c14e"/><path d="M18 50c5-7 11-10 14-10-1 6-5 11-12 12" fill="#d9f7ee" opacity=".9"/></svg>'''
 html=html.replace('__LOGO__',logo)
